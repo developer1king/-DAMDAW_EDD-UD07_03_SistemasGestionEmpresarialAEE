@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <template id="willmantech_id" name="WillmanTech">
+        <div>
+            <h1><t t-esc="'Bienvenido'"/></h1> <!--Evalúa la expresion e imprime caracteres HTML-->
+            <t t-if="usuario_activo"> <!--Uso de condicionales para mostrar mensaje si el usuario está activo-->
+                <p>Bienvenido trabajador de wilmantech, tu usuario es: <t t-esc="usuario"/></p>
+            </t>
+            <t t-else="">
+                <p>No existe usuario definido.</p>
+            </t>
+        </div>
+        <ul>
+            <li t-foreach="elementos" t-as="item"> <!-- Uso de foreach para iterar la lista de registros -->
+                <span t-esc="item_index"/>: <span t-esc="item.nombre"/>
+            </li>
+        </ul>
+        <div t-raw="contenido_html"></div> <!--Imprime el contenido HTML sin escapar-->
+    </template>
+</odoo>
