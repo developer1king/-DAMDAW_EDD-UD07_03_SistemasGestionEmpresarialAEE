@@ -11,3 +11,6 @@
 Aquí se explica como levantar el entorno ERP con el que se ha estado trabajando
 1. He estado instalando estas extensiones para VS code
 <img src="img/extensiones_VScode.png">Extensiones VS code</img>
+
+2. Después, donde se a creado el proyecto, se configura el archivo docker-compose.yml, y se le da en al botón correr todos los servicios en el código, viniendo a ser lo mismo que poner docker-compose up -y en la terminal de VS code 
+<img src="img/archivo_docker-compose.png">Archivo docker-compose</img>
