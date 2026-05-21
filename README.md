@@ -10,4 +10,4 @@
 ## Guía de instalación y reinstalación
 Aquí se explica como levantar el entorno ERP con el que se ha estado trabajando
 1. He estado instalando estas extensiones para VS code
-<img src="/-DAMDAW_EDD-UD07_03_SistemasGestionEmpresarialAEE/img/extensiones_VScode.png">Extensiones VS code</img>
+<img src="img/extensiones_VScode.png">Extensiones VS code</img>
